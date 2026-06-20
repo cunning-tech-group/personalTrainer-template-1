@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A high-energy personal trainer website template for coaches, fitness studios, online trainers, and bootcamp programs." />
+  <title>ForgeFit Coaching | Personal Trainer Template</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="layout">
+    <aside class="side-rail" aria-label="Brand sidebar">
+      <a class="brand" href="#top"><span>F</span><strong>ForgeFit</strong></a>
+      <nav class="rail-nav" aria-label="Section navigation">
+        <a href="#programs">Programs</a>
+        <a href="#results">Results</a>
+        <a href="#plan">Plan</a>
+        <a href="#apply">Apply</a>
+      </nav>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
+    </aside>
+
+    <div class="page">
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+        <a href="#programs">Programs</a>
+        <a href="#results">Results</a>
+        <a href="#plan">Plan</a>
+        <a href="#apply">Apply</a>
+      </nav>
+
+      <main id="main">
+        <section class="hero" id="top">
+          <div class="hero-copy reveal">
+            <p class="badge">1:1 coaching · strength · fat loss</p>
+            <h1>Train harder with a plan built around your real life.</h1>
+            <p>Use this template for personal trainers, online coaches, bootcamp programs, strength gyms, and transformation challenges.</p>
+            <div class="hero-actions">
+              <a class="btn neon" href="#apply">Start Coaching</a>
+              <a class="btn dark" href="#programs">View Programs</a>
+            </div>
+          </div>
+          <div class="performance-card reveal">
+            <img src="assets/images/hero.svg" alt="Personal training performance placeholder" />
+            <div class="metric-grid">
+              <div><span>Clients</span><strong>240+</strong></div>
+              <div><span>Avg. Plan</span><strong>12 wk</strong></div>
+              <div><span>Check-ins</span><strong>Weekly</strong></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="programs" id="programs">
+          <div class="section-heading reveal">
+            <p class="badge">Choose your lane</p>
+            <h2>Program cards designed to sell coaching packages.</h2>
+          </div>
+          <div class="program-grid reveal">
+            <article class="program-card featured">
+              <span>Most Popular</span>
+              <h3>12-Week Transformation</h3>
+              <p>Training plan, nutrition targets, check-ins, accountability, and progress tracking.</p>
+              <strong>$299/mo</strong>
+            </article>
+            <article class="program-card">
+              <span>Strength</span>
+              <h3>Build Muscle</h3>
+              <p>Progressive strength sessions, recovery guidance, and form-focused coaching.</p>
+              <strong>$249/mo</strong>
+            </article>
+            <article class="program-card">
+              <span>Conditioning</span>
+              <h3>Bootcamp Squad</h3>
+              <p>Small group training with high-energy sessions and community accountability.</p>
+              <strong>$149/mo</strong>
+            </article>
+          </div>
+        </section>
+
+        <section class="results-dashboard" id="results">
+          <div class="dashboard-copy reveal">
+            <p class="badge">Proof section</p>
+            <h2>Show transformations, metrics, and client wins.</h2>
+            <p>Different from a normal gallery, this section uses a fitness dashboard layout with progress stats and transformation cards.</p>
+          </div>
+          <div class="progress-panel reveal">
+            <div class="progress-row"><span>Fat loss clients</span><strong>87%</strong><div><i style="width:87%"></i></div></div>
+            <div class="progress-row"><span>Strength PRs</span><strong>73%</strong><div><i style="width:73%"></i></div></div>
+            <div class="progress-row"><span>Consistency score</span><strong>91%</strong><div><i style="width:91%"></i></div></div>
+          </div>
+          <div class="result-cards reveal">
+            <img src="assets/images/gallery-1.svg" alt="Transformation card placeholder one" />
+            <img src="assets/images/gallery-2.svg" alt="Transformation card placeholder two" />
+            <img src="assets/images/gallery-3.svg" alt="Transformation card placeholder three" />
+          </div>
+        </section>
+
+        <section class="weekly-plan" id="plan">
+          <div class="section-heading reveal">
+            <p class="badge">Weekly structure</p>
+            <h2>A schedule section for coaching expectations.</h2>
+          </div>
+          <div class="week-grid reveal">
+            <article><span>Mon</span><strong>Upper Strength</strong><p>Push, pull, core, and mobility.</p></article>
+            <article><span>Tue</span><strong>Conditioning</strong><p>Intervals and Zone 2 cardio.</p></article>
+            <article><span>Wed</span><strong>Lower Strength</strong><p>Squat, hinge, lunge patterns.</p></article>
+            <article><span>Thu</span><strong>Recovery</strong><p>Steps, stretching, and check-in.</p></article>
+            <article><span>Fri</span><strong>Full Body</strong><p>Performance circuit and finisher.</p></article>
+          </div>
+        </section>
+
+        <section class="calculator-section reveal" aria-label="Goal calculator demo">
+          <div>
+            <p class="badge">Interactive demo</p>
+            <h2>Goal estimate widget</h2>
+            <p>Use this as a lead magnet preview. It does not give medical advice; it simply shows how interactive website features can work.</p>
+          </div>
+          <form class="goal-form">
+            <label>Current weight<input type="number" min="80" max="500" value="200" name="weight"></label>
+            <label>Goal loss per week<select name="rate"><option value="0.5">0.5 lb/week</option><option value="1" selected>1 lb/week</option><option value="1.5">1.5 lb/week</option></select></label>
+            <label>Target loss<input type="number" min="1" max="100" value="12" name="loss"></label>
+            <button class="btn neon" type="submit">Estimate Timeline</button>
+            <p class="goal-result" role="status">Enter a goal to estimate your timeline.</p>
+          </form>
+        </section>
+
+        <section class="apply" id="apply">
+          <div class="apply-card reveal">
+            <div>
+              <p class="badge">Application</p>
+              <h2>Ready to build momentum?</h2>
+              <p>Replace this form with a coaching application, Calendly link, Trainerize onboarding, or email opt-in.</p>
+            </div>
+            <form class="application-form" name="trainer-application">
+              <label>Name<input type="text" name="name" placeholder="Your Name"></label>
+              <label>Email<input type="email" name="email" placeholder="you@example.com"></label>
+              <label>Primary Goal<select name="goal"><option>Lose fat</option><option>Build muscle</option><option>Get stronger</option><option>Improve consistency</option></select></label>
+              <button class="btn dark" type="submit">Apply for Coaching</button>
+              <p class="form-note" role="status"></p>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <strong>ForgeFit Coaching</strong>
+        <span>Replace with your trainer bio, location, social links, and legal disclaimer.</span>
+      </footer>
+    </div>
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>

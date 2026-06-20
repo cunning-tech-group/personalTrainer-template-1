@@ -1,0 +1,16 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 520' role='img' aria-label='Bootcamp'>
+      <defs>
+        <linearGradient id='g' x1='0' y1='0' x2='1' y2='1'>
+          <stop offset='0' stop-color='#080a12'/>
+          <stop offset='1' stop-color='#c7ff33'/>
+        </linearGradient>
+        <filter id='shadow' x='-20%' y='-20%' width='140%' height='140%'>
+          <feDropShadow dx='0' dy='22' stdDeviation='26' flood-color='#000' flood-opacity='.20'/>
+        </filter>
+      </defs>
+      <rect width='640' height='520' rx='36' fill='url(#g)'/>
+      <g fill='#f7f8f3' opacity='.20'><path d="M344 54L158 322h121l-38 196 187-270H303l41-194z"/><circle cx="104" cy="117" r="28"/><circle cx="514" cy="431" r="24"/></g>
+      <rect x='72' y='336' width='496' height='118' rx='28' fill='rgba(255,255,255,.18)' filter='url(#shadow)'/>
+      <text x='104' y='386' fill='#f7f8f3' font-family='Georgia, serif' font-size='36' font-weight='700'>Bootcamp</text>
+      <text x='104' y='426' fill='#f7f8f3' font-family='Arial, sans-serif' font-size='18' opacity='.86'>Bootcamp</text>
+    </svg>
